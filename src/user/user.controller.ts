@@ -5,8 +5,6 @@ import { UpdatePatchUserDTO } from "./dto/update-patch-user.dto";
 import { UserService } from "./user.service";
 import { LogInterceptor } from "interceptors/log.interceptor";
 import { ParamId } from "decorators/param-id.decorator";
-import { Roles } from "decorators/roles.decorator";
-import { Role } from "enums/role.enum";
 import { RoleGuard } from "guards/role.guard";
 import { AuthGuard } from "guards/auth.guard";
 
